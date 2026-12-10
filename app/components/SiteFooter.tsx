@@ -71,7 +71,8 @@ export default function SiteFooter({ waEvent = "whatsapp_click" }: { waEvent?: s
               <li><Link href="/renovacion-visa-americana" className="text-sm text-slate-600 transition hover:text-[#0B1F3A]">Renovación de visa USA</Link></li>
               <li><Link href="/adelanto-cita-visa-americana" className="text-sm text-slate-600 transition hover:text-[#0B1F3A]">Adelanto de cita USA</Link></li>
               <li><Link href="/visa-canada" className="text-sm text-slate-600 transition hover:text-[#0B1F3A]">Visa Canadá</Link></li>
-              <li><Link href="/visa-mexico" className="text-sm text-slate-600 transition hover:text-[#0B1F3A]">Visa México</Link></li>
+              <li><Link href="/visa-estudiante" className="text-sm text-slate-600 transition hover:text-[#0B1F3A]">Visa de estudiante</Link></li>
+              <li><Link href="/visa-trabajo" className="text-sm text-slate-600 transition hover:text-[#0B1F3A]">Visa de trabajo</Link></li>
             </ul>
           </div>
 

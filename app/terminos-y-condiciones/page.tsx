@@ -40,7 +40,7 @@ export default function TerminosYCondiciones() {
             <p className="mt-3 text-sm text-slate-300">
               {EMPRESA.razonSocial} · RUC {EMPRESA.ruc}
             </p>
-            <p className="mt-1 text-sm text-slate-400">Última actualización: noviembre de 2026</p>
+            <p className="mt-1 text-sm text-slate-400">Última actualización: diciembre de 2026</p>
           </div>
         </section>
 
@@ -80,7 +80,7 @@ export default function TerminosYCondiciones() {
               <p>
                 {EMPRESA.nombreComercial} ({EMPRESA.razonSocial}, RUC {EMPRESA.ruc}, domicilio en{" "}
                 {EMPRESA.domicilio}) es una empresa privada especializada en asesoría migratoria para la
-                preparación de solicitudes de visa de turismo para Estados Unidos, Canadá y México.
+                preparación de solicitudes de visa de turismo, estudio y trabajo para Estados Unidos y Canadá. En las visas de estudio y trabajo, la admisión a la institución y la oferta de empleo las gestiona el cliente: GoViaje no consigue admisiones ni empleo.
               </p>
               <p className="mt-3">
                 <strong>GoViaje NO es una embajada, consulado ni entidad de gobierno.</strong> No vendemos
@@ -153,19 +153,34 @@ export default function TerminosYCondiciones() {
                         incluye: "Todo lo del plan Smart + acompañamiento en el seguimiento del envío y recojo del pasaporte, modelo optimizado de carta de invitación en inglés y re-solicitud sin nuevos honorarios si tu visa es negada (una vez; ver cláusula 2.1).",
                       },
                       {
-                        plan: "Visa México — Básico",
-                        precio: "S/ 180",
-                        incluye: "Evaluación de tu perfil y elegibilidad, checklist de documentos requeridos, armado de carta de motivos de viaje y orientación para agendar tu cita.",
+                        plan: "Visa de Estudiante — Básico",
+                        precio: "S/ 580",
+                        incluye: "Evaluación del perfil y del plan de estudios, asesoría en el llenado del formulario (IRCC o DS-160), checklist documental y resolución de dudas por WhatsApp hasta presentar.",
                       },
                       {
-                        plan: "Visa México — Smart",
-                        precio: "S/ 250",
-                        incluye: "Todo lo del plan Básico + revisión de solvencia económica y sustento financiero, armado de carta laboral y comprobantes de arraigo, y asesoría en el agendamiento de cita consular.",
+                        plan: "Visa de Estudiante — Estándar",
+                        precio: "S/ 780",
+                        incluye: "Todo lo del servicio Básico + orientación para elegir institución y postular, revisión documental de fondos, patrocinio y arraigo, redacción de carta de explicación o plan de estudios, acompañamiento en la carga al portal o en el pago SEVIS y la cita, y soporte hasta la decisión.",
                       },
                       {
-                        plan: "Visa México — Premium",
-                        precio: "S/ 320",
-                        incluye: "Todo lo del plan Smart + simulacro personalizado de entrevista consular, revisión final completa del expediente y soporte prioritario durante todo el proceso.",
+                        plan: "Visa de Estudiante — Premium",
+                        precio: "S/ 1,180",
+                        incluye: "Todo lo del servicio Estándar + simulacro de entrevista consular F-1, revisión de coherencia del perfil público y redes sociales, respuesta guiada a solicitudes de documentos adicionales y atención prioritaria.",
+                      },
+                      {
+                        plan: "Visa de Trabajo — Básico",
+                        precio: "S/ 690",
+                        incluye: "Requiere oferta de empleo conseguida por el cliente. Evaluación de la oferta y de la ruta oficial, asesoría en el llenado del formulario (IRCC o DS-160), checklist documental y resolución de dudas por WhatsApp hasta presentar.",
+                      },
+                      {
+                        plan: "Visa de Trabajo — Estándar",
+                        precio: "S/ 980",
+                        incluye: "Todo lo del servicio Básico + revisión documental completa (oferta, contrato, títulos y experiencia), verificación de señales de alerta en la oferta, redacción de carta de explicación, acompañamiento en la carga al portal o en el pago y la cita, y soporte hasta la decisión.",
+                      },
+                      {
+                        plan: "Visa de Trabajo — Premium",
+                        precio: "S/ 1,480",
+                        incluye: "Todo lo del servicio Estándar + simulacro de entrevista consular, revisión final del expediente por el asesor principal, respuesta guiada a solicitudes de documentos adicionales y atención prioritaria. No incluye trámites del empleador (LMIA, petición I-129).",
                       },
                     ].map((row) => (
                       <tr key={row.plan} className="bg-white">

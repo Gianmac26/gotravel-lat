@@ -22,7 +22,7 @@ const geistMono = Geist_Mono({
 const SITE_URL = "https://goviaje.uk";
 const SITE_TITLE = "GoViaje | Asesoría Profesional para Visas de Turismo";
 const SITE_DESCRIPTION =
-  "Asesoría especializada para visas de turismo a Estados Unidos, Canadá y México. Fundador con +10 años en asesoría de visas, evaluación previa de tu caso y atención 100% online.";
+  "Asesoría especializada para visas de turismo, estudio y trabajo para Estados Unidos y Canadá. Fundador con +10 años en asesoría de visas, evaluación previa de tu caso y atención 100% online.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -76,7 +76,8 @@ const organizationJsonLd = {
   knowsAbout: [
     "Visa de turismo Estados Unidos B1/B2",
     "Visa de turismo Canadá",
-    "Visa de turismo México",
+    "Visa de estudiante Canadá y Estados Unidos",
+    "Visa de trabajo Canadá y Estados Unidos",
     "Asesoría migratoria",
   ],
   sameAs: [

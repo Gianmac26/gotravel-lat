@@ -35,8 +35,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
-      url: `${BASE_URL}/visa-mexico`,
-      lastModified: new Date("2026-09-15"),
+      url: `${BASE_URL}/visa-estudiante`,
+      lastModified: new Date("2026-12-10"),
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    {
+      url: `${BASE_URL}/visa-trabajo`,
+      lastModified: new Date("2026-12-10"),
       changeFrequency: "weekly",
       priority: 0.9,
     },
@@ -96,7 +102,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${BASE_URL}/blog/visa-mexico-peruanos-requisitos`,
-      lastModified: new Date("2026-10-25"),
+      lastModified: new Date("2026-12-10"),
       changeFrequency: "monthly",
       priority: 0.7,
     },
@@ -144,7 +150,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${BASE_URL}/terminos-y-condiciones`,
-      lastModified: new Date("2026-09-01"),
+      lastModified: new Date("2026-12-10"),
       changeFrequency: "yearly",
       priority: 0.3,
     },

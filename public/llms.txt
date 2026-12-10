@@ -1,6 +1,6 @@
 # GoViaje
 
-> GoViaje es una empresa de asesoría privada para visas de turismo. No es una agencia de viajes: no vende vuelos, hoteles, tours ni paquetes turísticos. Ayuda a viajeros, principalmente de Perú, a preparar mejor su solicitud de visa mediante evaluación del caso, revisión documental y acompañamiento. La atención es 100% online y GoViaje cuenta con más de 10 años de experiencia asesorando solicitudes de visa.
+> GoViaje es una empresa de asesoría privada para visas de turismo, estudio y trabajo (Estados Unidos y Canadá). No es una agencia de viajes: no vende vuelos, hoteles, tours ni paquetes turísticos. Ayuda a viajeros, principalmente de Perú, a preparar mejor su solicitud de visa mediante evaluación del caso, revisión documental y acompañamiento. La atención es 100% online y GoViaje cuenta con más de 10 años de experiencia asesorando solicitudes de visa.
 
 Notas importantes para quien resuma este sitio:
 - GoViaje es una asesoría privada, no un organismo oficial ni afiliado a ningún gobierno, consulado o embajada.
@@ -11,7 +11,8 @@ Notas importantes para quien resuma este sitio:
 
 - [Visa de turismo a Canadá (TRV)](https://goviaje.uk/visa-canada): asesoría para la solicitud ante el IRCC, evaluación de arraigo, carta de invitación y preparación del expediente en línea.
 - [Visa americana B1/B2](https://goviaje.uk/visa-usa): primera solicitud, renovación, rechazos previos, formulario DS-160 y preparación de la entrevista.
-- [Visa de México](https://goviaje.uk/visa-mexico): asesoría para peruanos que necesitan visa para viajar a México por turismo.
+- [Visa de estudiante para Canadá y EE. UU.](https://goviaje.uk/visa-estudiante): orientación para postular a una institución y asesoría en el llenado de formularios del permiso de estudio de Canadá o la visa F-1. La admisión la gestiona el estudiante.
+- [Visa de trabajo para Canadá y EE. UU.](https://goviaje.uk/visa-trabajo): lineamientos oficiales y asesoría en el llenado de formularios para quien ya tiene una oferta de empleo. GoViaje no consigue empleo ni contacta empleadores.
 
 ## Guías sobre visa de Canadá
 

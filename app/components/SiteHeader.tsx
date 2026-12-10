@@ -9,7 +9,8 @@ const USA_LINKS = [
 
 const NAV_LINKS = [
   { label: "Visa Canadá", href: "/visa-canada" },
-  { label: "Visa México", href: "/visa-mexico" },
+  { label: "Visa Estudiante", href: "/visa-estudiante" },
+  { label: "Visa Trabajo", href: "/visa-trabajo" },
   { label: "Blog", href: "/blog" },
   { label: "FAQ", href: "/#faq" },
 ] as const;

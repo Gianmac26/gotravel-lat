@@ -20,7 +20,8 @@ const WHATSAPP_URL = wa(WA_MENSAJES.general);
 const WHATSAPP_HERO_URL = WHATSAPP_URL;
 const WHATSAPP_USA_URL = wa(WA_MENSAJES.usa);
 const WHATSAPP_CANADA_URL = wa(WA_MENSAJES.canada);
-const WHATSAPP_MEXICO_URL = wa(WA_MENSAJES.mexico);
+const WHATSAPP_ESTUDIANTE_URL = wa(WA_MENSAJES.estudiante);
+const WHATSAPP_TRABAJO_URL = wa(WA_MENSAJES.trabajo);
 const CONSULTATION_URL = WHATSAPP_HERO_URL;
 
 
@@ -66,10 +67,17 @@ const QUICK_LINKS = [
     featured: false,
   },
   {
-    label: "Visa México",
-    benefit: "Trámite claro, 100% online",
-    icon: "🇲🇽",
-    href: "/visa-mexico",
+    label: "Visa de estudiante",
+    benefit: "Canadá y EE. UU., formulario en orden",
+    icon: "🎓",
+    href: "/visa-estudiante",
+    featured: false,
+  },
+  {
+    label: "Visa de trabajo",
+    benefit: "Si ya tienes oferta de empleo",
+    icon: "💼",
+    href: "/visa-trabajo",
     featured: false,
   },
 ] as const;
@@ -77,7 +85,7 @@ const QUICK_LINKS = [
 const WHY_CHOOSE = [
   {
     title: "Más de 10 años de experiencia de nuestro fundador en asesoría de visas",
-    desc: "Nuestro fundador lleva más de una década asesorando solicitudes de visa para Estados Unidos, Canadá y México. Conocemos qué revisa el consulado y cómo preparar un caso sólido.",
+    desc: "Nuestro fundador lleva más de una década asesorando solicitudes de visa para Estados Unidos y Canadá. Conocemos qué revisa el consulado y cómo preparar un caso sólido.",
   },
   {
     title: "Especialistas en visas, no en viajes",
@@ -127,9 +135,15 @@ const SERVICES = [
     featured: false,
   },
   {
-    title: "Visa México",
-    description: "Acompañamiento en el trámite para ingresar a México.",
-    href: "/visa-mexico",
+    title: "Visa de estudiante",
+    description: "Orientación para postular y asesoría en el formulario del permiso de estudio de Canadá o la visa F-1.",
+    href: "/visa-estudiante",
+    featured: false,
+  },
+  {
+    title: "Visa de trabajo",
+    description: "Si ya conseguiste una oferta de empleo, te ayudamos con los formularios y la revisión documental.",
+    href: "/visa-trabajo",
     featured: false,
   },
 ] as const;
@@ -152,13 +166,13 @@ const CANADA_FEATURES = [
   "Orientación sobre tiempos y proceso IRCC",
 ] as const;
 
-const MEXICO_FEATURES = [
-  "Visa de turismo para ingresar a México",
-  "Asesoría según tu país de origen",
-  "Revisión de documentación requerida",
-  "Orientación en formularios y trámites",
-  "Proceso remoto sin desplazamientos",
-  "Soporte hasta la presentación de tu solicitud",
+const ESTUDIO_TRABAJO_FEATURES = [
+  "Permiso de estudio de Canadá y visa F-1 de EE. UU.",
+  "Orientación sobre cómo elegir y postular a una institución",
+  "Visa de trabajo si ya tienes una oferta de empleo",
+  "Asesoría en el llenado de formularios oficiales",
+  "Revisión documental de fondos, arraigo y sustentos",
+  "Lineamientos oficiales, sin promesas de empleo ni admisión",
 ] as const;
 
 const PROCESS_STEPS = [
@@ -214,8 +228,8 @@ const FAQS = [
     a: `Monitoreamos disponibilidad consular mediante Agenda VisaBot. ${ADELANTO.proveedor} ${ADELANTO.disponibilidad} ${ADELANTO.devolucion}`,
   },
   {
-    q: "¿También trabajan visas para Canadá y México?",
-    a: "Sí. Somos especialistas en visas de turismo para Estados Unidos, Canadá y México. No vendemos vuelos, hoteles ni paquetes turísticos.",
+    q: "¿También asesoran visas de estudio y de trabajo?",
+    a: "Sí, para Canadá y Estados Unidos. Te orientamos y te ayudamos con los formularios y la revisión documental. La admisión a la institución y la oferta de empleo las consigues tú: no conseguimos empleo ni admisiones. No vendemos vuelos, hoteles ni paquetes turísticos.",
   },
 ] as const;
 
@@ -422,7 +436,7 @@ export default function Home() {
             </h1>
 
             <p className="mt-3 line-clamp-2 max-w-[calc(100vw-2rem)] text-[0.8125rem] leading-snug text-slate-300 min-[375px]:text-sm sm:mt-4 sm:max-w-3xl sm:text-lg sm:leading-relaxed">
-              Visas de turismo para Estados Unidos, Canadá y México. Más de 10 años ayudando a viajeros a aplicar con mayor confianza.
+              Visas de turismo, estudio y trabajo para Estados Unidos y Canadá. Más de 10 años ayudando a viajeros a aplicar con mayor confianza.
             </p>
 
             <div className="mt-5 flex max-w-[calc(100vw-2rem)] flex-col gap-3 sm:mt-8 sm:max-w-none sm:flex-row sm:items-start">
@@ -462,7 +476,7 @@ export default function Home() {
               ¿Qué necesitas hoy?
             </h2>
 
-            <div className="mt-4 grid max-w-[calc(100vw-2rem)] grid-cols-2 gap-3 sm:max-w-none lg:grid-cols-5 lg:gap-4">
+            <div className="mt-4 grid max-w-[calc(100vw-2rem)] grid-cols-2 gap-3 sm:max-w-none sm:grid-cols-3 lg:grid-cols-6 lg:gap-4">
               {QUICK_LINKS.map((link) => (
                 <a
                   key={link.href}
@@ -667,49 +681,56 @@ export default function Home() {
           </div>
         </section>
 
-        {/* ═══════════ VISA MÉXICO ═══════════ */}
-        <section id="visa-mexico" className="bg-[#F1F5F9] px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
+        {/* ═══════════ ESTUDIOS Y TRABAJO ═══════════ */}
+        <section id="estudios-trabajo" className="bg-[#F1F5F9] px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
           <div className="mx-auto max-w-6xl">
             <div className="grid items-center gap-10 lg:grid-cols-2">
               <div>
-                <SectionLabel>México</SectionLabel>
-                <SectionTitle className="mt-3">Visa de turismo a México</SectionTitle>
+                <SectionLabel>Estudios y trabajo</SectionLabel>
+                <SectionTitle className="mt-3">Visa de estudiante y visa de trabajo</SectionTitle>
                 <p className="mt-4 text-base leading-relaxed text-slate-600">
-                  Desde 2024, México exige visa de visitante a los peruanos para ingresar como turistas. Te acompañamos en todo el proceso, desde la evaluación hasta tu entrevista en la Embajada de México en Lima.
+                  Para Canadá y Estados Unidos. Te explicamos los lineamientos oficiales y te ayudamos con los formularios y la revisión documental. La admisión y la oferta de empleo las consigues tú: así cuidamos que tu solicitud sea real y coherente.
                 </p>
-                <FeatureList items={MEXICO_FEATURES} />
+                <FeatureList items={ESTUDIO_TRABAJO_FEATURES} />
                 <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-                  <BtnPrimary href="/visa-mexico" className="w-full sm:w-auto">
-                    Ver planes desde S/180
+                  <BtnPrimary href="/visa-estudiante" className="w-full sm:w-auto">
+                    Visa de estudiante
                     <IconArrow />
                   </BtnPrimary>
-                  <BtnWhatsApp href={WHATSAPP_MEXICO_URL} cta_position="middle" service="visa-mexico" className="w-full sm:w-auto">
-                    Consultar visa México
-                  </BtnWhatsApp>
+                  <BtnPrimary href="/visa-trabajo" className="w-full sm:w-auto">
+                    Visa de trabajo
+                    <IconArrow />
+                  </BtnPrimary>
                 </div>
               </div>
 
               <div className="rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-sm sm:p-8">
-                <h3 className="text-lg font-semibold text-[#0B1F3A]">Países que atendemos</h3>
-                <p className="mt-2 text-sm text-slate-600">
-                  Principalmente viajeros de Latinoamérica que requieren visa para ingresar a México.
-                </p>
-                <div className="mt-5 flex flex-wrap gap-2">
-                  {["Perú", "Colombia", "Ecuador", "Otros LATAM"].map((country) => (
-                    <span
-                      key={country}
-                      className="rounded-full border border-[#E2E8F0] bg-[#F1F5F9] px-4 py-1.5 text-sm font-medium text-slate-700"
-                    >
-                      {country}
-                    </span>
+                <h3 className="text-lg font-semibold text-[#0B1F3A]">Antes de escribirnos</h3>
+                <div className="mt-5 space-y-3">
+                  {[
+                    { label: "Estudios", value: "Admisión o postulación en curso" },
+                    { label: "Trabajo", value: "Oferta de empleo por escrito" },
+                    { label: "Fondos", value: "Matrícula y manutención" },
+                  ].map((row) => (
+                    <div key={row.label} className="flex items-center justify-between gap-3 rounded-xl bg-[#F1F5F9] px-4 py-3">
+                      <span className="text-sm font-medium text-slate-700">{row.label}</span>
+                      <span className="rounded-full bg-[#00C896]/10 px-2.5 py-0.5 text-right text-xs font-semibold text-[#00A87D]">
+                        {row.value}
+                      </span>
+                    </div>
                   ))}
                 </div>
-                <div className="mt-6 rounded-xl bg-[#F1F5F9] p-4">
-                  <p className="text-sm font-medium text-[#0B1F3A]">Proceso 100% online</p>
-                  <p className="mt-1 text-sm text-slate-600">
-                    Sin necesidad de visitar una agencia de viajes. Asesoría remota de principio a fin.
-                  </p>
+                <div className="mt-6 flex flex-col gap-3">
+                  <BtnWhatsApp href={WHATSAPP_ESTUDIANTE_URL} cta_position="middle" service="visa-estudiante" className="w-full">
+                    Consultar visa de estudiante
+                  </BtnWhatsApp>
+                  <BtnWhatsApp href={WHATSAPP_TRABAJO_URL} cta_position="middle" service="visa-trabajo" className="w-full">
+                    Consultar visa de trabajo
+                  </BtnWhatsApp>
                 </div>
+                <p className="mt-5 text-xs text-slate-500">
+                  No conseguimos empleo ni admisiones, y no garantizamos aprobaciones: la decisión es de la autoridad migratoria.
+                </p>
               </div>
             </div>
           </div>

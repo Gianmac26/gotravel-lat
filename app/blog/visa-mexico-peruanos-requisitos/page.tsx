@@ -32,6 +32,7 @@ const SECTIONS = [
         "Tarjeta de residente permanente de alguno de esos países, o de Chile, Colombia o Perú (según el caso).",
       ] },
       { type: "callout" as const, text: "Si tienes alguno de estos documentos vigentes, puedes ingresar a México sin tramitar visa adicional. Conviene verificar tu caso puntual antes de asumirlo." },
+      { type: "p" as const, text: "Por eso, para muchos viajeros peruanos el camino más útil es tramitar primero la visa americana B1/B2 o la visa de Canadá: además de servir para esos países, una visa vigente de Estados Unidos o Canadá te exonera de la visa mexicana. En GoViaje nos especializamos en esas dos solicitudes." },
     ],
   },
   {
@@ -83,7 +84,7 @@ export default function VisaMexicoPeruanos() {
     author: { "@type": "Organization", name: "GoViaje" },
     publisher: { "@type": "Organization", name: "GoViaje" },
     datePublished: "2026-07-30",
-    dateModified: "2026-10-25",
+    dateModified: "2026-12-10",
     about: "Visa de turista para México desde Perú",
   };
 
@@ -95,11 +96,14 @@ export default function VisaMexicoPeruanos() {
         tag="Visa México"
         title="¿Peruanos necesitan visa para México? Requisitos"
         dek="Desde el 6 de mayo de 2024 según la SRE/INM. Si tienes visa vigente de EE.UU., Canadá, Schengen, UK o Japón, estás exonerado. Requisitos y cita consular en Lima."
-        updated="octubre de 2026"
+        updated="diciembre de 2026"
         sections={SECTIONS}
         faqs={FAQS}
-        relatedHref="/visa-mexico"
-        relatedLabel="Ver planes desde S/180"
+        relatedHref="/visa-usa"
+        relatedLabel="Ver asesoría para visa americana"
+        ctaHeading="¿Quieres viajar a México con tu visa americana o canadiense?"
+        ctaText="Una visa vigente de EE. UU. o Canadá te exonera de la visa mexicana. Te ayudamos a preparar tu solicitud para cualquiera de las dos."
+        service="visa-usa"
       />
     </>
   );

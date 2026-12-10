@@ -1,7 +1,7 @@
 "use client";
 import type { ReactNode } from "react";
 
-export type WAService = "visa-usa" | "visa-canada" | "visa-mexico" | "general";
+export type WAService = "visa-usa" | "visa-canada" | "visa-estudiante" | "visa-trabajo" | "general";
 export type WAPosition = "top" | "middle" | "bottom" | "floating";
 
 declare global {
@@ -23,7 +23,8 @@ function detectService(pathname: string): WAService {
     pathname.startsWith("/visa-canada") ||
     /canadiense|carta-invitacion|cuanto-cuesta-demora-visa-canada/.test(pathname)
   ) return "visa-canada";
-  if (pathname.startsWith("/visa-mexico") || pathname.includes("visa-mexico")) return "visa-mexico";
+  if (pathname.startsWith("/visa-estudiante")) return "visa-estudiante";
+  if (pathname.startsWith("/visa-trabajo")) return "visa-trabajo";
   return "general";
 }
 
