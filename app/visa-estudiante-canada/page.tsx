@@ -296,8 +296,8 @@ export default function VisaEstudianteCanada() {
       <GuideCards
         heading="Guías útiles antes de aplicar"
         posts={[
-          { href: "/blog/cuanto-dinero-necesito-visa-canadiense", title: "¿Cuánto dinero necesito para la visa canadiense? (2026)", excerpt: "Cómo evalúa el IRCC la solvencia y qué documentos presentar." },
-          { href: "/blog/visa-canadiense-rechazada-que-hacer", title: "Visa canadiense rechazada: qué hacer (2026)", excerpt: "Cómo leer las notas del oficial y cuándo volver a aplicar." },
+          { href: "/blog/cuanto-dinero-necesito-estudiar-en-canada", title: "¿Cuánto dinero necesito para estudiar en Canadá? (2026)", excerpt: "Matrícula + CAD 23,448 + transporte, y cómo probarlo." },
+          { href: "/blog/carta-explicacion-permiso-estudio-canada", title: "Carta de explicación para el permiso de estudio (2026)", excerpt: "Estructura, errores y motivos de rechazo del IRCC." },
           { href: "/blog/cuanto-cuesta-demora-visa-canada", title: "Visa Canadá: costo y tiempo de espera (2026)", excerpt: "Tasas del IRCC, biométricos y tiempos de procesamiento." },
         ]}
       />

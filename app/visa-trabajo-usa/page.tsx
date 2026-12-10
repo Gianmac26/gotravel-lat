@@ -275,8 +275,8 @@ export default function VisaTrabajoUsa() {
         heading="Guías útiles antes de tu entrevista"
         posts={[
           { href: "/blog/como-llenar-ds160-paso-a-paso", title: "Cómo llenar el DS-160 paso a paso (2026)", excerpt: "Errores frecuentes y qué revisar antes de enviarlo." },
-          { href: "/blog/preguntas-entrevista-visa-americana", title: "Preguntas de la entrevista de visa americana (2026)", excerpt: "Cómo prepararte para responder con claridad." },
-          { href: "/blog/razones-rechazo-visa-americana", title: "Por qué niegan la visa americana: 5 razones (2026)", excerpt: "Qué revisa el oficial y cómo evitar errores." },
+          { href: "/blog/como-trabajar-legalmente-en-estados-unidos", title: "Cómo trabajar legalmente en Estados Unidos (2026)", excerpt: "H-1B, H-2, L-1, O-1 y TN: quién inicia el trámite." },
+          { href: "/blog/ofertas-trabajo-estados-unidos-falsas-como-verificar", title: "Ofertas de trabajo en EE. UU.: cómo verificarlas (2026)", excerpt: "Número de recibo USCIS, registro H-2 y señales de estafa." },
         ]}
       />
 

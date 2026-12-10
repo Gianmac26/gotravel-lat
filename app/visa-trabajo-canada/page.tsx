@@ -291,9 +291,9 @@ export default function VisaTrabajoCanada() {
       <GuideCards
         heading="Guías útiles antes de aplicar"
         posts={[
-          { href: "/blog/cuanto-cuesta-demora-visa-canada", title: "Visa Canadá: costo y tiempo de espera (2026)", excerpt: "Tasas del IRCC, biométricos y tiempos de procesamiento." },
+          { href: "/blog/como-trabajar-en-canada-desde-peru", title: "Cómo trabajar en Canadá desde Perú (2026)", excerpt: "LMIA, tratados de libre comercio y permisos abiertos." },
           { href: "/blog/visa-canadiense-rechazada-que-hacer", title: "Visa canadiense rechazada: qué hacer (2026)", excerpt: "Cómo leer las notas del oficial y cuándo volver a aplicar." },
-          { href: "/blog/cuanto-dinero-necesito-visa-canadiense", title: "¿Cuánto dinero necesito para la visa canadiense? (2026)", excerpt: "Cómo evalúa el IRCC la solvencia económica." },
+          { href: "/blog/lmia-canada-que-es-ofertas-falsas", title: "LMIA en Canadá: qué es y cómo detectar ofertas falsas", excerpt: "Quién la paga y cómo verificar tu oferta." },
         ]}
       />
 
