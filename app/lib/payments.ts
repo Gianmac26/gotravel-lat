@@ -56,13 +56,13 @@ export const PAYMENTS = {
         currency: "PEN",
         url: "https://checkout.izipay.pe/link/29e9e7nuspftmz",
       },
-      // Visa de Estudiante y Visa de Trabajo — mientras la URL empiece con TODO_, el botón abre WhatsApp.
-      estudianteBasico: { label: "Servicio Básico - Visa de Estudiante", amount: 580, currency: "PEN", url: "TODO_IZIPAY_ESTUDIANTE_BASICO" },
-      estudianteEstandar: { label: "Servicio Estándar - Visa de Estudiante", amount: 780, currency: "PEN", url: "TODO_IZIPAY_ESTUDIANTE_ESTANDAR" },
-      estudiantePremium: { label: "Servicio Premium - Visa de Estudiante", amount: 1180, currency: "PEN", url: "TODO_IZIPAY_ESTUDIANTE_PREMIUM" },
-      trabajoBasico: { label: "Servicio Básico - Visa de Trabajo", amount: 690, currency: "PEN", url: "TODO_IZIPAY_TRABAJO_BASICO" },
-      trabajoEstandar: { label: "Servicio Estándar - Visa de Trabajo", amount: 980, currency: "PEN", url: "TODO_IZIPAY_TRABAJO_ESTANDAR" },
-      trabajoPremium: { label: "Servicio Premium - Visa de Trabajo", amount: 1480, currency: "PEN", url: "TODO_IZIPAY_TRABAJO_PREMIUM" },
+      // Visa de Estudiante y Visa de Trabajo (links creados el 10/12/2026, tipo General, vencen 31/12/2026).
+      estudianteBasico: { label: "Servicio Básico - Visa de Estudiante", amount: 580, currency: "PEN", url: "https://checkout.izipay.pe/link/29e9e7l7z5oxj1" },
+      estudianteEstandar: { label: "Servicio Estándar - Visa de Estudiante", amount: 780, currency: "PEN", url: "https://checkout.izipay.pe/link/29e9e7ihmcdau8" },
+      estudiantePremium: { label: "Servicio Premium - Visa de Estudiante", amount: 1180, currency: "PEN", url: "https://checkout.izipay.pe/link/29e9e7i7ttv4zo" },
+      trabajoBasico: { label: "Servicio Básico - Visa de Trabajo", amount: 690, currency: "PEN", url: "https://checkout.izipay.pe/link/29e9e79hvpuvel" },
+      trabajoEstandar: { label: "Servicio Estándar - Visa de Trabajo", amount: 980, currency: "PEN", url: "https://checkout.izipay.pe/link/29e9e7ijiywg29" },
+      trabajoPremium: { label: "Servicio Premium - Visa de Trabajo", amount: 1480, currency: "PEN", url: "https://checkout.izipay.pe/link/29e9e73becit7g" },
     },
   },
   paypal: {
