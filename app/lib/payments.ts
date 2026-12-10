@@ -93,3 +93,19 @@ export type IzipayPlanKey = keyof typeof PAYMENTS.izipay.links;
 export function izipayLinksActive(): boolean {
   return Date.now() < new Date(PAYMENTS.izipay.expiresAt).getTime();
 }
+
+/**
+ * Checkout integrado de Izipay (formulario incrustado, API REST V4).
+ * Se enciende con NEXT_PUBLIC_IZIPAY_CHECKOUT=on en Vercel, después de cargar las claves
+ * IZIPAY_* (ver docs/izipay-checkout.md). Apagado: los CTA siguen usando los links de pago.
+ */
+export const IZIPAY_CHECKOUT_ENABLED = process.env.NEXT_PUBLIC_IZIPAY_CHECKOUT === "on";
+
+/** Destino del botón "Pagar" de un plan: checkout propio (si está encendido) o link de Izipay. */
+export function izipayPay(key: IzipayPlanKey): { available: boolean; href: string; external: boolean } {
+  if (IZIPAY_CHECKOUT_ENABLED) {
+    return { available: true, href: `/checkout?plan=${key}`, external: false };
+  }
+  const url: string = PAYMENTS.izipay.links[key].url;
+  return { available: izipayLinksActive() && !url.startsWith("TODO_"), href: url, external: true };
+}

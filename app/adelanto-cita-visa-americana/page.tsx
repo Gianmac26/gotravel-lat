@@ -6,7 +6,7 @@ import LineaHonorarios from "../components/LineaHonorarios";
 import WALink from "../components/WALink";
 import GuideCards from "../components/GuideCards";
 import { PayPalSection, IzipayMicrocopy } from "../visa-usa/PlanesSection";
-import { PAYMENTS, izipayLinksActive } from "../lib/payments";
+import { PAYMENTS, izipayPay } from "../lib/payments";
 import { ADELANTO, EMPRESA, TASA_USA } from "../lib/empresa";
 
 const WA_TEXT =
@@ -332,7 +332,7 @@ export default function AdelantoCitaVisaAmericana() {
 function PriceSection() {
   const adelanto = PAYMENTS.izipay.links.adelanto;
   const usd = PAYMENTS.paypal.usdAmounts.adelanto;
-  const active = izipayLinksActive();
+  const pay = izipayPay("adelanto");
   const waAfterPay = `${EMPRESA.whatsappHref}?text=${encodeURIComponent(
     `Hola, acabo de pagar ${adelanto.label} por Izipay. Adjunto mi comprobante para iniciar mi trámite.`
   )}`;
@@ -354,17 +354,17 @@ function PriceSection() {
         </p>
 
         <div className="mt-6 space-y-3">
-          {active ? (
+          {pay.available ? (
             <>
               <a
-                href={adelanto.url}
-                target="_blank"
-                rel="noopener noreferrer"
+                href={pay.href}
+                {...(pay.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
                 className="inline-flex min-h-[48px] w-full items-center justify-center rounded-full bg-[#0B1F3A] px-5 py-3 font-bold text-white transition hover:bg-[#162d52]"
               >
                 {`Pagar S/ ${adelanto.amount} con Izipay`}
               </a>
               <IzipayMicrocopy />
+              {pay.external && (
               <p className="text-center text-xs text-slate-500">
                 Después de pagar,{" "}
                 <WALink
@@ -378,6 +378,7 @@ function PriceSection() {
                 </WALink>{" "}
                 para iniciar el monitoreo.
               </p>
+              )}
             </>
           ) : (
             <WALink

@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import WALink, { type WAPosition, type WAService } from "../WALink";
 import LineaHonorarios from "../LineaHonorarios";
-import { PAYMENTS, izipayLinksActive, type IzipayPlanKey } from "../../lib/payments";
+import { PAYMENTS, izipayPay, type IzipayPlanKey } from "../../lib/payments";
 import { EMPRESA } from "../../lib/empresa";
 
 /**
@@ -77,7 +77,8 @@ export type LandingPlan = {
 
 export function PlanCard({ plan, service }: { plan: LandingPlan; service: WAService }) {
   const izipay = plan.izipayKey ? PAYMENTS.izipay.links[plan.izipayKey] : null;
-  const canPay = !!izipay && plan.amount !== null && izipayLinksActive() && !izipay.url.startsWith("TODO_");
+  const pay = plan.izipayKey ? izipayPay(plan.izipayKey) : null;
+  const canPay = !!izipay && !!pay && plan.amount !== null && pay.available;
   const price = plan.amount !== null ? `S/${plan.amount.toLocaleString("en-US")}` : null;
 
   const waAfterPay = izipay
@@ -114,12 +115,11 @@ export function PlanCard({ plan, service }: { plan: LandingPlan; service: WAServ
       </ul>
 
       <div className="mt-8 space-y-3">
-        {canPay && izipay ? (
+        {canPay && izipay && pay ? (
           <>
             <a
-              href={izipay.url}
-              target="_blank"
-              rel="noopener noreferrer"
+              href={pay.href}
+              {...(pay.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
               className="inline-flex w-full items-center justify-center rounded-full bg-[#0B1F3A] px-5 py-4 font-bold text-white transition hover:bg-[#162d52]"
             >
               Pagar {price} con Izipay
@@ -129,6 +129,7 @@ export function PlanCard({ plan, service }: { plan: LandingPlan; service: WAServ
               <br />
               En tu estado de cuenta: <span className="font-semibold">{PAYMENTS.izipay.merchantDescriptor}</span>
             </p>
+            {pay.external && (
             <p className="text-center text-xs text-slate-500">
               Después de pagar,{" "}
               <WALink
@@ -142,6 +143,7 @@ export function PlanCard({ plan, service }: { plan: LandingPlan; service: WAServ
               </WALink>{" "}
               para iniciar tu trámite.
             </p>
+            )}
           </>
         ) : (
           <WALink
