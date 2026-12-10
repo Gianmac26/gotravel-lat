@@ -35,13 +35,25 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
-      url: `${BASE_URL}/visa-estudiante`,
+      url: `${BASE_URL}/visa-estudiante-usa`,
       lastModified: new Date("2026-12-10"),
       changeFrequency: "weekly",
       priority: 0.9,
     },
     {
-      url: `${BASE_URL}/visa-trabajo`,
+      url: `${BASE_URL}/visa-trabajo-usa`,
+      lastModified: new Date("2026-12-10"),
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    {
+      url: `${BASE_URL}/visa-estudiante-canada`,
+      lastModified: new Date("2026-12-10"),
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    {
+      url: `${BASE_URL}/visa-trabajo-canada`,
       lastModified: new Date("2026-12-10"),
       changeFrequency: "weekly",
       priority: 0.9,

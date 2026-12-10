@@ -250,3 +250,47 @@ export function WAIcon({ className = "h-5 w-5" }: { className?: string }) {
     </svg>
   );
 }
+
+/** JSON-LD de una landing de servicio: FAQPage + Service + BreadcrumbList (con nodo padre por país). */
+export function landingJsonLd({
+  url,
+  name,
+  serviceType,
+  description,
+  faqs,
+  parent,
+}: {
+  url: string;
+  name: string;
+  serviceType: string;
+  description: string;
+  faqs: readonly { q: string; a: string }[];
+  parent: { name: string; url: string };
+}) {
+  return [
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      name,
+      serviceType,
+      provider: { "@id": "https://goviaje.uk/#organization", "@type": "Organization", name: "GoViaje", url: "https://goviaje.uk" },
+      areaServed: ["PE", "CO", "MX", "EC"],
+      url,
+      description,
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Inicio", item: "https://goviaje.uk" },
+        { "@type": "ListItem", position: 2, name: parent.name, item: parent.url },
+        { "@type": "ListItem", position: 3, name, item: url },
+      ],
+    },
+  ];
+}

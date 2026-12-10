@@ -20,8 +20,6 @@ const WHATSAPP_URL = wa(WA_MENSAJES.general);
 const WHATSAPP_HERO_URL = WHATSAPP_URL;
 const WHATSAPP_USA_URL = wa(WA_MENSAJES.usa);
 const WHATSAPP_CANADA_URL = wa(WA_MENSAJES.canada);
-const WHATSAPP_ESTUDIANTE_URL = wa(WA_MENSAJES.estudiante);
-const WHATSAPP_TRABAJO_URL = wa(WA_MENSAJES.trabajo);
 const CONSULTATION_URL = WHATSAPP_HERO_URL;
 
 
@@ -70,14 +68,14 @@ const QUICK_LINKS = [
     label: "Visa de estudiante",
     benefit: "Canadá y EE. UU., formulario en orden",
     icon: "🎓",
-    href: "/visa-estudiante",
+    href: "#estudios-trabajo",
     featured: false,
   },
   {
     label: "Visa de trabajo",
     benefit: "Si ya tienes oferta de empleo",
     icon: "💼",
-    href: "/visa-trabajo",
+    href: "#estudios-trabajo",
     featured: false,
   },
 ] as const;
@@ -136,14 +134,14 @@ const SERVICES = [
   },
   {
     title: "Visa de estudiante",
-    description: "Orientación para postular y asesoría en el formulario del permiso de estudio de Canadá o la visa F-1.",
-    href: "/visa-estudiante",
+    description: "Visa F-1 para EE. UU. o permiso de estudio para Canadá: orientación para postular y asesoría en los formularios.",
+    href: "#estudios-trabajo",
     featured: false,
   },
   {
     title: "Visa de trabajo",
-    description: "Si ya conseguiste una oferta de empleo, te ayudamos con los formularios y la revisión documental.",
-    href: "/visa-trabajo",
+    description: "EE. UU. o Canadá: si ya conseguiste una oferta de empleo, te ayudamos con los formularios y la revisión documental.",
+    href: "#estudios-trabajo",
     featured: false,
   },
 ] as const;
@@ -692,13 +690,21 @@ export default function Home() {
                   Para Canadá y Estados Unidos. Te explicamos los lineamientos oficiales y te ayudamos con los formularios y la revisión documental. La admisión y la oferta de empleo las consigues tú: así cuidamos que tu solicitud sea real y coherente.
                 </p>
                 <FeatureList items={ESTUDIO_TRABAJO_FEATURES} />
-                <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-                  <BtnPrimary href="/visa-estudiante" className="w-full sm:w-auto">
-                    Visa de estudiante
+                <div className="mt-8 grid gap-3 sm:grid-cols-2">
+                  <BtnPrimary href="/visa-estudiante-usa" className="w-full">
+                    Estudiar en EE. UU. (F-1)
                     <IconArrow />
                   </BtnPrimary>
-                  <BtnPrimary href="/visa-trabajo" className="w-full sm:w-auto">
-                    Visa de trabajo
+                  <BtnPrimary href="/visa-trabajo-usa" className="w-full">
+                    Trabajar en EE. UU.
+                    <IconArrow />
+                  </BtnPrimary>
+                  <BtnPrimary href="/visa-estudiante-canada" className="w-full">
+                    Estudiar en Canadá
+                    <IconArrow />
+                  </BtnPrimary>
+                  <BtnPrimary href="/visa-trabajo-canada" className="w-full">
+                    Trabajar en Canadá
                     <IconArrow />
                   </BtnPrimary>
                 </div>
@@ -721,11 +727,11 @@ export default function Home() {
                   ))}
                 </div>
                 <div className="mt-6 flex flex-col gap-3">
-                  <BtnWhatsApp href={WHATSAPP_ESTUDIANTE_URL} cta_position="middle" service="visa-estudiante" className="w-full">
-                    Consultar visa de estudiante
+                  <BtnWhatsApp href={wa(WA_MENSAJES.estudianteUsa)} cta_position="middle" service="visa-estudiante-usa" className="w-full">
+                    Consultar estudios en EE. UU.
                   </BtnWhatsApp>
-                  <BtnWhatsApp href={WHATSAPP_TRABAJO_URL} cta_position="middle" service="visa-trabajo" className="w-full">
-                    Consultar visa de trabajo
+                  <BtnWhatsApp href={wa(WA_MENSAJES.estudianteCanada)} cta_position="middle" service="visa-estudiante-canada" className="w-full">
+                    Consultar estudios en Canadá
                   </BtnWhatsApp>
                 </div>
                 <p className="mt-5 text-xs text-slate-500">

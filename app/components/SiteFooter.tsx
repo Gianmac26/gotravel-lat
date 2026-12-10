@@ -71,8 +71,10 @@ export default function SiteFooter({ waEvent = "whatsapp_click" }: { waEvent?: s
               <li><Link href="/renovacion-visa-americana" className="text-sm text-slate-600 transition hover:text-[#0B1F3A]">Renovación de visa USA</Link></li>
               <li><Link href="/adelanto-cita-visa-americana" className="text-sm text-slate-600 transition hover:text-[#0B1F3A]">Adelanto de cita USA</Link></li>
               <li><Link href="/visa-canada" className="text-sm text-slate-600 transition hover:text-[#0B1F3A]">Visa Canadá</Link></li>
-              <li><Link href="/visa-estudiante" className="text-sm text-slate-600 transition hover:text-[#0B1F3A]">Visa de estudiante</Link></li>
-              <li><Link href="/visa-trabajo" className="text-sm text-slate-600 transition hover:text-[#0B1F3A]">Visa de trabajo</Link></li>
+              <li><Link href="/visa-estudiante-usa" className="text-sm text-slate-600 transition hover:text-[#0B1F3A]">Visa de estudiante EE. UU.</Link></li>
+              <li><Link href="/visa-trabajo-usa" className="text-sm text-slate-600 transition hover:text-[#0B1F3A]">Visa de trabajo EE. UU.</Link></li>
+              <li><Link href="/visa-estudiante-canada" className="text-sm text-slate-600 transition hover:text-[#0B1F3A]">Permiso de estudio Canadá</Link></li>
+              <li><Link href="/visa-trabajo-canada" className="text-sm text-slate-600 transition hover:text-[#0B1F3A]">Permiso de trabajo Canadá</Link></li>
             </ul>
           </div>
 

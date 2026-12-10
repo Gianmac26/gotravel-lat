@@ -54,16 +54,20 @@ function Block({ block }: { block: ArticleBlock }) {
 const MID_CTA_MOMENT: Record<WAService, string> = {
   "visa-usa": "antes de tu cita",
   "visa-canada": "antes de enviar tu solicitud a IRCC",
-  "visa-estudiante": "antes de presentar tu solicitud",
-  "visa-trabajo": "antes de presentar tu solicitud",
+  "visa-estudiante-usa": "antes de tu entrevista F-1",
+  "visa-trabajo-usa": "antes de tu entrevista",
+  "visa-estudiante-canada": "antes de enviar tu solicitud a IRCC",
+  "visa-trabajo-canada": "antes de enviar tu solicitud a IRCC",
   general: "antes de iniciar tu trámite",
 };
 
 const MID_CTA_WHATSAPP_MOMENT: Record<WAService, string> = {
   "visa-usa": "antes de mi cita",
   "visa-canada": "antes de enviar mi solicitud a IRCC",
-  "visa-estudiante": "antes de presentar mi solicitud",
-  "visa-trabajo": "antes de presentar mi solicitud",
+  "visa-estudiante-usa": "antes de mi entrevista F-1",
+  "visa-trabajo-usa": "antes de mi entrevista",
+  "visa-estudiante-canada": "antes de enviar mi solicitud a IRCC",
+  "visa-trabajo-canada": "antes de enviar mi solicitud a IRCC",
   general: "antes de iniciar mi trámite",
 };
 
