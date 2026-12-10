@@ -4,7 +4,7 @@ import SiteHeader from "../components/SiteHeader";
 import SiteFooter from "../components/SiteFooter";
 import AvisoNoAfiliacion from "../components/AvisoNoAfiliacion";
 import LineaHonorarios from "../components/LineaHonorarios";
-import { PAYMENTS, izipayLinksActive } from "../lib/payments";
+import { PAYMENTS, izipayPay } from "../lib/payments";
 import { EMPRESA } from "../lib/empresa";
 import WALink, { type WAPosition } from "../components/WALink";
 import GuideCards from "../components/GuideCards";
@@ -946,9 +946,8 @@ function BtnWA({ href, children, className = "", waPosition = "middle" }: { href
 }
 
 function PlanCard({ plan }: { plan: Plan }) {
-  const active = izipayLinksActive();
   const izipay = PAYMENTS.izipay.links[plan.izipayKey];
-  const hasRealUrl = !izipay.url.startsWith("TODO_");
+  const pay = izipayPay(plan.izipayKey);
 
   const waAfterPay = `${EMPRESA.whatsappHref}?text=${encodeURIComponent(
     `Hola, acabo de pagar el ${izipay.label} por Izipay. Adjunto mi comprobante para iniciar mi trámite.`
@@ -980,12 +979,11 @@ function PlanCard({ plan }: { plan: Plan }) {
       </ul>
 
       <div className="mt-8 space-y-3">
-        {active && hasRealUrl ? (
+        {pay.available ? (
           <>
             <a
-              href={izipay.url}
-              target="_blank"
-              rel="noopener noreferrer"
+              href={pay.href}
+              {...(pay.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
               className="inline-flex w-full items-center justify-center rounded-full bg-[#0B1F3A] px-5 py-4 font-bold text-white transition hover:bg-[#162d52]"
             >
               Pagar {plan.price} con Izipay
@@ -994,6 +992,7 @@ function PlanCard({ plan }: { plan: Plan }) {
               Pago seguro con tarjeta, Yape, Plin o QR.<br />
               En tu estado de cuenta: <span className="font-semibold">{PAYMENTS.izipay.merchantDescriptor}</span>
             </p>
+            {pay.external && (
             <p className="text-center text-xs text-slate-500">
               Después de pagar,{" "}
               <WALink
@@ -1007,6 +1006,7 @@ function PlanCard({ plan }: { plan: Plan }) {
               </WALink>{" "}
               para iniciar tu trámite.
             </p>
+            )}
           </>
         ) : (
           <WALink
