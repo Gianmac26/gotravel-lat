@@ -253,6 +253,8 @@ export default function FormReclamacion() {
                 <option>Asesoría de visa – Estados Unidos</option>
                 <option>Asesoría de visa – Renovación EE.UU.</option>
                 <option>Asesoría de visa – Canadá</option>
+                <option>Asesoría de visa – Estudiante</option>
+                <option>Asesoría de visa – Trabajo</option>
                 <option>Asesoría de visa – México</option>
                 <option>Adelanto de cita</option>
                 <option>Otro</option>

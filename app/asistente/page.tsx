@@ -9,7 +9,7 @@ const ASISTENTE_URL = "https://app.heygen.com/card/giancarlo-martinez";
 
 const TITLE = "Habla con el asistente de GoViaje";
 const DESCRIPTION =
-  "Resuelve tus dudas sobre la visa de turismo a EE. UU., Canadá o México al instante, por voz, 24/7.";
+  "Resuelve tus dudas sobre la visa de turismo a EE. UU. o Canadá al instante, por voz, 24/7.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
