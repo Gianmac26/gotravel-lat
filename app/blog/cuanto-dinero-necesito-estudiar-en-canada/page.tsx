@@ -27,8 +27,8 @@ const SECTIONS = [
       {
         type: "list" as const,
         items: [
-          "Fuera de Quebec (solicitudes desde el 1 de septiembre de 2026): CAD 23,448 para el estudiante, más CAD 6,318 por cada familiar que te acompañe.",
-          "Quebec: CAD 24,617 para una persona y CAD 5,254 por cada familiar adicional (montos fijados por la provincia).",
+          "Fuera de Quebec (solicitudes desde el 1 de septiembre de 2026): CAD 23,448 para el estudiante solo. Si viajas con familia, el monto total depende del número de personas, incluido tú: 2 personas CAD 29,192; 3 personas CAD 35,888; 4 personas CAD 43,572; 5 personas CAD 49,419; 6 personas CAD 55,736; 7 personas CAD 62,054, y CAD 6,318 por cada persona adicional a partir de la octava.",
+          "Quebec: el monto lo fija el gobierno provincial (CAD 24,617 para una persona). Si viajas con familia, revisa la tabla por tamaño de familia en el sitio oficial de Quebec.",
           "La matrícula figura en tu carta de aceptación. Si ya la pagaste, adjunta el recibo y ese monto se descuenta.",
           "El transporte se suma aparte. Calcúlalo con una cotización real de pasajes.",
         ],
@@ -100,7 +100,7 @@ const SECTIONS = [
           "Usar fondos de terceros sin explicar el vínculo ni el origen.",
           "Depósitos de último momento sin documento que los respalde.",
           "Patrocinadores con ingresos que no alcanzan para cubrir sus propios gastos y los tuyos.",
-          "Olvidar sumar a los familiares que viajan contigo.",
+          "Olvidar usar el monto por tamaño de familia si viajan contigo tu pareja o tus hijos.",
         ],
       },
       { type: "callout" as const, text: "GoViaje es una asesoría privada, no afiliada al Gobierno de Canadá, al IRCC ni a ninguna embajada. No conseguimos admisiones ni empleo y no garantizamos aprobaciones: te orientamos y te ayudamos a preparar la solicitud y la documentación." },
@@ -111,7 +111,7 @@ const SECTIONS = [
 const FAQS = [
   {
     q: "¿Cuánto dinero necesito para estudiar en Canadá en 2026?",
-    a: "Fuera de Quebec, para solicitudes desde el 1 de septiembre de 2026: la matrícula del primer año, más CAD 23,448 de manutención y el costo del transporte. Suma CAD 6,318 por cada familiar que te acompañe. En Quebec el monto de manutención es CAD 24,617 para una persona.",
+    a: "Fuera de Quebec, para solicitudes desde el 1 de septiembre de 2026: la matrícula del primer año, más CAD 23,448 de manutención y el costo del transporte. Si viajas con familia, la manutención total sube según el número de personas (por ejemplo, CAD 29,192 para 2 personas y CAD 43,572 para 4). En Quebec el monto lo fija la provincia: CAD 24,617 para una persona.",
   },
   {
     q: "¿Es obligatorio el GIC para estudiar en Canadá?",
@@ -205,6 +205,11 @@ export default function CuantoDineroNecesitoEstudiarEnCanada() {
             <li>
               <a href="https://ircc.canada.ca/english/information/fees/fees.asp" target="_blank" rel="noopener noreferrer" className="text-[#008F6B] hover:underline">
                 → IRCC: Tarifas vigentes
+              </a>
+            </li>
+            <li>
+              <a href="https://www.quebec.ca/en/education/study-quebec/required-conditions/costs-studies" target="_blank" rel="noopener noreferrer" className="text-[#008F6B] hover:underline">
+                → Gobierno de Quebec: costos de estudio y montos de manutención
               </a>
             </li>
           </ul>

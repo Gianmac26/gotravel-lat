@@ -210,6 +210,11 @@ export default function CartaExplicacionPermisoEstudioCanada() {
                 → IRCC: Tarifas vigentes
               </a>
             </li>
+            <li>
+              <a href="https://www.quebec.ca/en/education/study-quebec/required-conditions/costs-studies" target="_blank" rel="noopener noreferrer" className="text-[#008F6B] hover:underline">
+                → Gobierno de Quebec: costos de estudio y montos de manutención
+              </a>
+            </li>
           </ul>
           <p className="mt-2 text-slate-500">Verificado: diciembre 2026. Las tasas y reglas pueden cambiar; confirma siempre en la fuente oficial antes de pagar.</p>
         </div>
