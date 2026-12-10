@@ -44,13 +44,14 @@ export async function POST(request: Request) {
   const cantidad = Number(meta.cantidad) || 1;
   const totalCentimos = answer.orderDetails?.orderTotalAmount ?? tx?.amount ?? 0;
 
-  if (!producto || totalCentimos !== producto.amount * cantidad * 100) {
-    // Pagado pero con un monto que no cuadra con el catálogo: revisar a mano en el panel.
+  const montoOk = !!producto && totalCentimos === producto.amount * cantidad * 100;
+  if (!montoOk) {
+    // Pagado pero con un producto o monto que no cuadra con el catálogo: se aparta para revisión manual.
     console.error("[izipay-ipn] monto no coincide con el catálogo", { orderId, productoId: meta.productoId, totalCentimos });
   }
 
   await notificarPago({
-    evento: "pago_confirmado",
+    evento: montoOk ? "pago_confirmado" : "pago_en_revision",
     idempotencyKey: orderId,
     pasarela: "izipay",
     transaccionId: tx?.uuid ?? "",

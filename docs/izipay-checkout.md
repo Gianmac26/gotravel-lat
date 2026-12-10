@@ -53,6 +53,8 @@ Si falta cualquier clave, `/checkout` redirige al link de pago del plan: el siti
 }
 ```
 
+Si el producto o el monto no cuadran con el catálogo, llega `"evento": "pago_en_revision"` con el mismo formato: no entregar el servicio automáticamente, revisar en el panel de Izipay.
+
 La IPN puede llegar más de una vez: deduplicar por `idempotencyKey`. Si el webhook falla, se reintenta 3 veces.
 
 ## Fuera de alcance de esta versión

@@ -3,7 +3,9 @@
 // el pago queda solo en el log de Vercel y en el panel de Izipay.
 
 export type PagoConfirmado = {
-  evento: "pago_confirmado";
+  // "pago_en_revision": pagado según Izipay, pero el producto o el monto no cuadran con el catálogo.
+  // No entregar el servicio automáticamente: revisar a mano en el panel de Izipay.
+  evento: "pago_confirmado" | "pago_en_revision";
   idempotencyKey: string; // = orderId. La IPN puede llegar más de una vez: deduplicar por este valor.
   pasarela: "izipay";
   transaccionId: string;
@@ -17,7 +19,7 @@ export type PagoConfirmado = {
 
 export async function notificarPago(pago: PagoConfirmado): Promise<void> {
   // Log estructurado (sin datos de tarjeta: nunca pasan por nuestro servidor).
-  console.log("[pago_confirmado]", JSON.stringify({ ...pago, cliente: { ...pago.cliente, email: "***" } }));
+  console.log(`[${pago.evento}]`, JSON.stringify({ ...pago, cliente: { ...pago.cliente, email: "***" } }));
 
   const url = process.env.PAGOS_WEBHOOK_URL;
   if (!url) return;

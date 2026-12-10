@@ -110,12 +110,12 @@ export default function CheckoutForm({
 
     (async () => {
       try {
-        cargarCss(`${KR_STATIC}/ext/classic-reset.css`);
+        cargarCss(`${KR_STATIC}/ext/neon-reset.min.css`);
         await cargarScript(`${KR_STATIC}/stable/kr-payment-form.min.js`, {
           "kr-public-key": publicKeyRef.current,
           "kr-language": "es-ES",
         });
-        await cargarScript(`${KR_STATIC}/ext/classic.js`);
+        await cargarScript(`${KR_STATIC}/ext/neon.js`);
         const KR = await esperarKR();
         if (cancelado) return;
         await KR.setFormConfig({ formToken, "kr-language": "es-ES" });
