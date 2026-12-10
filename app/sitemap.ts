@@ -60,7 +60,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${BASE_URL}/blog`,
-      lastModified: new Date("2026-10-25"),
+      lastModified: new Date("2026-12-10"),
       changeFrequency: "weekly",
       priority: 0.8,
     },
@@ -177,6 +177,54 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: new Date("2026-09-01"),
       changeFrequency: "yearly",
       priority: 0.4,
+    },
+    {
+      url: `${BASE_URL}/blog/como-estudiar-en-estados-unidos-desde-peru`,
+      lastModified: new Date("2026-12-10"),
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${BASE_URL}/blog/preguntas-entrevista-visa-estudiante-f1`,
+      lastModified: new Date("2026-12-10"),
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${BASE_URL}/blog/como-trabajar-legalmente-en-estados-unidos`,
+      lastModified: new Date("2026-12-10"),
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${BASE_URL}/blog/ofertas-trabajo-estados-unidos-falsas-como-verificar`,
+      lastModified: new Date("2026-12-10"),
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${BASE_URL}/blog/cuanto-dinero-necesito-estudiar-en-canada`,
+      lastModified: new Date("2026-12-10"),
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${BASE_URL}/blog/carta-explicacion-permiso-estudio-canada`,
+      lastModified: new Date("2026-12-10"),
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${BASE_URL}/blog/como-trabajar-en-canada-desde-peru`,
+      lastModified: new Date("2026-12-10"),
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${BASE_URL}/blog/lmia-canada-que-es-ofertas-falsas`,
+      lastModified: new Date("2026-12-10"),
+      changeFrequency: "monthly",
+      priority: 0.8,
     },
   ];
 }

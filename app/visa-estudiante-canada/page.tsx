@@ -84,7 +84,7 @@ const FAQS = [
   },
   {
     q: "¿Cuánto dinero necesito para estudiar en Canadá?",
-    a: "Desde el 1 de septiembre de 2026, el IRCC pide demostrar CAD 23,448 para manutención de una persona que estudiará fuera de Quebec, más CAD 6,318 por cada familiar adicional. A eso se suma la matrícula del primer año y el transporte. Quebec tiene su propio monto (CAD 24,617 para una persona).",
+    a: "Desde el 1 de septiembre de 2026, el IRCC pide demostrar CAD 23,448 para manutención de una persona que estudiará fuera de Quebec, y montos mayores según el tamaño de la familia (por ejemplo, CAD 29,192 para 2 personas y CAD 43,572 para 4). A eso se suma la matrícula del primer año y el transporte. Quebec tiene su propio monto (CAD 24,617 para una persona).",
   },
   {
     q: "¿Qué es la carta de atestación provincial (PAL/TAL)?",
@@ -203,7 +203,7 @@ export default function VisaEstudianteCanada() {
           ["Tasa de permiso de estudio", "CAD 150", "Por solicitante, al presentar la solicitud"],
           ["Biométricos", "CAD 85", "Si no tienes biométricos vigentes"],
           ["Manutención: 1 persona", "CAD 23,448", "Fuera de Quebec, solicitudes desde el 1 de septiembre de 2026"],
-          ["Manutención: cada familiar adicional", "CAD 6,318", "Fuera de Quebec"],
+          ["Manutención: 2 personas", "CAD 29,192", "Fuera de Quebec; el monto sube con cada familiar (4 personas: CAD 43,572)"],
           ["Manutención en Quebec: 1 persona", "CAD 24,617", "Monto fijado por Quebec"],
           ["Matrícula y transporte", "Según tu programa", "Debes demostrar la matrícula del primer año y el pasaje"],
         ]}
@@ -296,8 +296,8 @@ export default function VisaEstudianteCanada() {
       <GuideCards
         heading="Guías útiles antes de aplicar"
         posts={[
-          { href: "/blog/cuanto-dinero-necesito-visa-canadiense", title: "¿Cuánto dinero necesito para la visa canadiense? (2026)", excerpt: "Cómo evalúa el IRCC la solvencia y qué documentos presentar." },
-          { href: "/blog/visa-canadiense-rechazada-que-hacer", title: "Visa canadiense rechazada: qué hacer (2026)", excerpt: "Cómo leer las notas del oficial y cuándo volver a aplicar." },
+          { href: "/blog/cuanto-dinero-necesito-estudiar-en-canada", title: "¿Cuánto dinero necesito para estudiar en Canadá? (2026)", excerpt: "Matrícula + CAD 23,448 + transporte, y cómo probarlo." },
+          { href: "/blog/carta-explicacion-permiso-estudio-canada", title: "Carta de explicación para el permiso de estudio (2026)", excerpt: "Estructura, errores y motivos de rechazo del IRCC." },
           { href: "/blog/cuanto-cuesta-demora-visa-canada", title: "Visa Canadá: costo y tiempo de espera (2026)", excerpt: "Tasas del IRCC, biométricos y tiempos de procesamiento." },
         ]}
       />

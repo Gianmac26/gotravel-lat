@@ -5,9 +5,9 @@ import SiteFooter from "../components/SiteFooter";
 import { BLOG_POSTS as POSTS } from "../lib/blog-posts";
 
 export const metadata: Metadata = {
-  title: "Guías para tu visa americana, canadiense y mexicana",
+  title: "Guías de visas para Estados Unidos y Canadá: turismo, estudios y trabajo",
   description:
-    "Artículos especializados sobre requisitos, costos, errores comunes y consejos para la visa de turismo a Estados Unidos, Canadá y México. Actualizado 2026.",
+    "Artículos con fuentes oficiales sobre requisitos, costos y errores comunes en visas de turismo, estudios y trabajo para Estados Unidos y Canadá. Actualizado 2026.",
   alternates: { canonical: "https://goviaje.uk/blog" },
 };
 
@@ -35,7 +35,7 @@ export default function BlogIndex() {
             Recursos
           </span>
           <h1 className="mt-4 text-4xl font-black tracking-tight sm:text-5xl">
-            Guías de visas de turismo
+            Guías de visas: turismo, estudios y trabajo
           </h1>
           <p className="mt-4 text-base leading-7 text-slate-300">
             Artículos escritos por nuestro equipo para ayudarte a entender los requisitos,

@@ -79,6 +79,34 @@ export const BLOG_POSTS: BlogPost[] = [
       "Comparativa honesta: qué puedes hacer tú mismo, dónde se equivoca la gente y cuándo conviene una asesoría.",
     tag: "Estados Unidos",
   },
+  {
+    slug: "como-estudiar-en-estados-unidos-desde-peru",
+    title: "Cómo estudiar en Estados Unidos desde Perú: guía paso a paso (2026)",
+    excerpt:
+      "Escuela certificada por SEVP, I-20, fondos, tarifa SEVIS y visa F-1: el orden correcto, los plazos y las tasas oficiales.",
+    tag: "Estados Unidos",
+  },
+  {
+    slug: "preguntas-entrevista-visa-estudiante-f1",
+    title: "Preguntas en la entrevista de visa de estudiante F-1 (2026)",
+    excerpt:
+      "Qué busca el oficial con cada pregunta sobre tu programa, tus fondos y tu regreso, y los errores que llevan a un 214(b).",
+    tag: "Estados Unidos",
+  },
+  {
+    slug: "como-trabajar-legalmente-en-estados-unidos",
+    title: "Cómo trabajar legalmente en Estados Unidos desde Latinoamérica (2026)",
+    excerpt:
+      "H-1B, H-2A, H-2B, L-1, O-1 y TN: quién inicia el trámite, cuánto cuesta y qué ruta es realista para tu perfil.",
+    tag: "Estados Unidos",
+  },
+  {
+    slug: "ofertas-trabajo-estados-unidos-falsas-como-verificar",
+    title: "Ofertas de trabajo en Estados Unidos: cómo verificar si son reales (2026)",
+    excerpt:
+      "Cómo comprobar el número de recibo de USCIS y el registro H-2, y 8 señales de estafa antes de pagar.",
+    tag: "Estados Unidos",
+  },
   // ── Canadá ───────────────────────────────────────────────────────────────
   {
     slug: "cuanto-dinero-necesito-visa-canadiense",
@@ -113,6 +141,34 @@ export const BLOG_POSTS: BlogPost[] = [
     title: "Visa canadiense rechazada: qué hacer y cómo volver a aplicar (2026)",
     excerpt:
       "Cómo leer las notas del oficial, cuándo conviene volver a aplicar y qué documentación mejora tu caso.",
+    tag: "Canadá",
+  },
+  {
+    slug: "cuanto-dinero-necesito-estudiar-en-canada",
+    title: "¿Cuánto dinero necesito para estudiar en Canadá? Guía de fondos 2026",
+    excerpt:
+      "Matrícula + CAD 23,448 de manutención + transporte. Cómo calcular tu monto y qué pruebas de fondos acepta el IRCC.",
+    tag: "Canadá",
+  },
+  {
+    slug: "carta-explicacion-permiso-estudio-canada",
+    title: "Carta de explicación para el permiso de estudio de Canadá (2026)",
+    excerpt:
+      "Estructura recomendada, cómo explicar los puntos difíciles y los motivos de rechazo más comunes.",
+    tag: "Canadá",
+  },
+  {
+    slug: "como-trabajar-en-canada-desde-peru",
+    title: "Cómo trabajar en Canadá desde Perú: rutas legales (2026)",
+    excerpt:
+      "LMIA, ofertas exentas por tratados de libre comercio y permisos abiertos: quién inicia el trámite y cuánto cuesta.",
+    tag: "Canadá",
+  },
+  {
+    slug: "lmia-canada-que-es-ofertas-falsas",
+    title: "LMIA en Canadá: qué es, quién la paga y cómo detectar ofertas falsas",
+    excerpt:
+      "La LMIA la paga el empleador, nunca el trabajador. Cómo verificar tu oferta y las señales de estafa más comunes.",
     tag: "Canadá",
   },
   // ── México ───────────────────────────────────────────────────────────────

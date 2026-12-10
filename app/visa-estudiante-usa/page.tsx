@@ -306,8 +306,8 @@ export default function VisaEstudianteUsa() {
         heading="Guías útiles antes de tu entrevista"
         posts={[
           { href: "/blog/como-llenar-ds160-paso-a-paso", title: "Cómo llenar el DS-160 paso a paso (2026)", excerpt: "Errores frecuentes y qué revisar antes de enviarlo." },
-          { href: "/blog/solvencia-economica-visa-americana", title: "Solvencia económica para la visa americana (2026)", excerpt: "Qué revisa el oficial consular sobre tus fondos." },
-          { href: "/blog/razones-rechazo-visa-americana", title: "Por qué niegan la visa americana: 5 razones (2026)", excerpt: "Cómo funciona la sección 214(b) y cómo evitarla." },
+          { href: "/blog/como-estudiar-en-estados-unidos-desde-peru", title: "Cómo estudiar en Estados Unidos desde Perú (2026)", excerpt: "Escuela SEVP, I-20, fondos y visa F-1 en el orden correcto." },
+          { href: "/blog/preguntas-entrevista-visa-estudiante-f1", title: "Preguntas en la entrevista de visa F-1 (2026)", excerpt: "Qué busca el oficial y cómo responder con claridad." },
         ]}
       />
 
