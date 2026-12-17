@@ -10,7 +10,7 @@ import { EMPRESA } from "../../lib/empresa";
  */
 
 export function wa(text: string) {
-  return `https://wa.me/51928672932?text=${encodeURIComponent(text)}`;
+  return `${EMPRESA.whatsappHref}?text=${encodeURIComponent(text)}`;
 }
 
 export function Eyebrow({ children, dark = false }: { children: ReactNode; dark?: boolean }) {

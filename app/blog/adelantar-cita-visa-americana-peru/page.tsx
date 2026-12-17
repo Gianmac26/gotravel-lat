@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleLayout from "../../components/ArticleLayout";
 import WALink from "../../components/WALink";
+import { EMPRESA } from "../../lib/empresa";
 
 export const metadata: Metadata = {
   title: "Adelantar o reprogramar cita visa americana Perú",
@@ -18,7 +19,7 @@ export const metadata: Metadata = {
 };
 
 const WA_URL =
-  "https://wa.me/51928672932?text=Hola%20GoViaje%2C%20quiero%20consultar%20sobre%20adelanto%20de%20cita%20para%20mi%20visa%20americana.";
+  `${EMPRESA.whatsappHref}?text=Hola%20GoViaje%2C%20quiero%20consultar%20sobre%20adelanto%20de%20cita%20para%20mi%20visa%20americana.`;
 
 const SECTIONS = [
   {

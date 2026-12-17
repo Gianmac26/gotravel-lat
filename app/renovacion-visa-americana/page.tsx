@@ -11,8 +11,8 @@ import { EMPRESA, TASA_USA } from "../lib/empresa";
 
 const WA_TEXT =
   "Hola GoViaje, quiero evaluar si califico para renovar mi visa americana sin entrevista";
-const WA_URL = `https://wa.me/51928672932?text=${encodeURIComponent(WA_TEXT)}`;
-const WA_ACOMPANAR = `https://wa.me/51928672932?text=${encodeURIComponent(
+const WA_URL = `${EMPRESA.whatsappHref}?text=${encodeURIComponent(WA_TEXT)}`;
+const WA_ACOMPANAR = `${EMPRESA.whatsappHref}?text=${encodeURIComponent(
   "Hola GoViaje, quiero asesoría para renovar mi visa americana con acompañamiento"
 )}`;
 

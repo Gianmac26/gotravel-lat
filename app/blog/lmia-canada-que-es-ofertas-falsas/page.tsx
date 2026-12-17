@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleLayout from "../../components/ArticleLayout";
 import WALink from "../../components/WALink";
+import { EMPRESA } from "../../lib/empresa";
 export const metadata: Metadata = {
   title: "LMIA en Canadá: qué es, quién la paga y cómo detectar ofertas falsas",
   description:
@@ -17,7 +18,7 @@ export const metadata: Metadata = {
 };
 
 const WA_URL =
-  "https://wa.me/51928672932?text=Hola%20GoViaje%2C%20tengo%20una%20oferta%20de%20trabajo%20en%20Canad%C3%A1%20con%20LMIA%20y%20quiero%20que%20revisen%20mi%20caso.";
+  `${EMPRESA.whatsappHref}?text=Hola%20GoViaje%2C%20tengo%20una%20oferta%20de%20trabajo%20en%20Canad%C3%A1%20con%20LMIA%20y%20quiero%20que%20revisen%20mi%20caso.`;
 
 const SECTIONS = [
   {

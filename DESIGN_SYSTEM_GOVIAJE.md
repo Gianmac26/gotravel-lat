@@ -392,7 +392,7 @@ className="text-xs font-semibold uppercase tracking-wide text-[#00A87D]"
 GoTravel tiene **dos CTAs primarios** que deben estar presentes en todas las páginas:
 
 1. **Evaluación de perfil** → `BtnPrimary` → enlace a `/analisis-perfil-ia`
-2. **WhatsApp** → `BtnWhatsApp` → enlace a `https://wa.me/51928672932`
+2. **WhatsApp** → `BtnWhatsApp` → enlace a `EMPRESA.whatsappHref` (`https://wa.me/12084398419`, definido en `app/lib/empresa.ts`). Llamadas: `EMPRESA.telefonoHref` (+51 928 672 932), solo en footer y schema
 
 > El orden es siempre: Evaluación primero, WhatsApp segundo. Nunca invertir el orden.
 

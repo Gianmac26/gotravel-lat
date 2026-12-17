@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleLayout from "../../components/ArticleLayout";
 import WALink from "../../components/WALink";
+import { EMPRESA } from "../../lib/empresa";
 export const metadata: Metadata = {
   title: "Ofertas de trabajo en EE. UU. falsas: cómo verificarlas (2026)",
   description:
@@ -17,7 +18,7 @@ export const metadata: Metadata = {
 };
 
 const WA_URL =
-  "https://wa.me/51928672932?text=Hola%20GoViaje%2C%20tengo%20una%20oferta%20de%20trabajo%20en%20EE.%20UU.%20y%20quiero%20que%20revisen%20si%20el%20tr%C3%A1mite%20es%20correcto.";
+  `${EMPRESA.whatsappHref}?text=Hola%20GoViaje%2C%20tengo%20una%20oferta%20de%20trabajo%20en%20EE.%20UU.%20y%20quiero%20que%20revisen%20si%20el%20tr%C3%A1mite%20es%20correcto.`;
 
 const SECTIONS = [
   {

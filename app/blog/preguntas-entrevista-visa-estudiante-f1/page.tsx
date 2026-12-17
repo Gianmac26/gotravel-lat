@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleLayout from "../../components/ArticleLayout";
 import WALink from "../../components/WALink";
+import { EMPRESA } from "../../lib/empresa";
 export const metadata: Metadata = {
   title: "Preguntas en la entrevista de visa F-1 y cómo responder (2026)",
   description:
@@ -17,7 +18,7 @@ export const metadata: Metadata = {
 };
 
 const WA_URL =
-  "https://wa.me/51928672932?text=Hola%20GoViaje%2C%20tengo%20mi%20I-20%20y%20quiero%20prepararme%20para%20la%20entrevista%20de%20visa%20F-1.";
+  `${EMPRESA.whatsappHref}?text=Hola%20GoViaje%2C%20tengo%20mi%20I-20%20y%20quiero%20prepararme%20para%20la%20entrevista%20de%20visa%20F-1.`;
 
 const SECTIONS = [
   {

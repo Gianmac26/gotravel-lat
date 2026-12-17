@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import ArticleLayout from "../../components/ArticleLayout";
 import WALink from "../../components/WALink";
+import { EMPRESA } from "../../lib/empresa";
 
 export const metadata: Metadata = {
   title: "Visa Canadá sin viajes previos: cómo aplicar por primera vez (2026)",
@@ -17,7 +18,7 @@ export const metadata: Metadata = {
 };
 
 const WA_URL =
-  "https://wa.me/51928672932?text=Hola%20GoViaje%2C%20nunca%20he%20viajado%20y%20quiero%20saber%20c%C3%B3mo%20preparar%20mi%20primera%20visa%20de%20Canad%C3%A1.";
+  `${EMPRESA.whatsappHref}?text=Hola%20GoViaje%2C%20nunca%20he%20viajado%20y%20quiero%20saber%20c%C3%B3mo%20preparar%20mi%20primera%20visa%20de%20Canad%C3%A1.`;
 
 const SECTIONS = [
   {

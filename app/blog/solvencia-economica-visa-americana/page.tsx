@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import ArticleLayout from "../../components/ArticleLayout";
 import WALink from "../../components/WALink";
+import { EMPRESA } from "../../lib/empresa";
 
 export const metadata: Metadata = {
   title: "¿Cuánto dinero mostrar para la visa americana?",
@@ -17,7 +18,7 @@ export const metadata: Metadata = {
 };
 
 const WA_URL =
-  "https://wa.me/51928672932?text=Hola%20GoViaje%2C%20quiero%20saber%20si%20mi%20perfil%20econ%C3%B3mico%20es%20suficiente%20para%20la%20visa%20americana.";
+  `${EMPRESA.whatsappHref}?text=Hola%20GoViaje%2C%20quiero%20saber%20si%20mi%20perfil%20econ%C3%B3mico%20es%20suficiente%20para%20la%20visa%20americana.`;
 
 const SECTIONS = [
   {

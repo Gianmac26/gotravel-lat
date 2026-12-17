@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleLayout from "../../components/ArticleLayout";
 import WALink from "../../components/WALink";
+import { EMPRESA } from "../../lib/empresa";
 export const metadata: Metadata = {
   title: "Cómo trabajar en Canadá desde Perú: rutas legales 2026",
   description:
@@ -17,7 +18,7 @@ export const metadata: Metadata = {
 };
 
 const WA_URL =
-  "https://wa.me/51928672932?text=Hola%20GoViaje%2C%20ya%20tengo%20una%20oferta%20de%20empleo%20en%20Canad%C3%A1%20y%20quiero%20orientaci%C3%B3n%20para%20el%20permiso%20de%20trabajo.";
+  `${EMPRESA.whatsappHref}?text=Hola%20GoViaje%2C%20ya%20tengo%20una%20oferta%20de%20empleo%20en%20Canad%C3%A1%20y%20quiero%20orientaci%C3%B3n%20para%20el%20permiso%20de%20trabajo.`;
 
 const SECTIONS = [
   {

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleLayout from "../../components/ArticleLayout";
 import WALink from "../../components/WALink";
+import { EMPRESA } from "../../lib/empresa";
 
 export const metadata: Metadata = {
   title: "Visa canadiense rechazada: qué hacer ahora (2026)",
@@ -18,7 +19,7 @@ export const metadata: Metadata = {
 };
 
 const WA_URL =
-  "https://wa.me/51928672932?text=Hola%20GoViaje%2C%20me%20rechazaron%20la%20visa%20canadiense%20y%20quiero%20evaluar%20mi%20caso%20para%20volver%20a%20aplicar.";
+  `${EMPRESA.whatsappHref}?text=Hola%20GoViaje%2C%20me%20rechazaron%20la%20visa%20canadiense%20y%20quiero%20evaluar%20mi%20caso%20para%20volver%20a%20aplicar.`;
 
 const SECTIONS = [
   {
