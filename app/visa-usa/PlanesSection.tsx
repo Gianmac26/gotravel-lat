@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { PAYMENTS, izipayLinksActive } from "../lib/payments";
+import { PAYMENTS, izipayPay } from "../lib/payments";
 import { EMPRESA, TASA_USA } from "../lib/empresa";
 import WALink from "../components/WALink";
 import LineaHonorarios from "../components/LineaHonorarios";
@@ -150,8 +150,6 @@ export function PayPalSection({
 }
 
 export default function PlanesSection() {
-  const active = izipayLinksActive();
-
   const waAfterPay = (planLabel: string) =>
     `${EMPRESA.whatsappHref}?text=${encodeURIComponent(
       `Hola, acabo de pagar el ${planLabel} por Izipay. Adjunto mi comprobante para iniciar mi trámite.`
@@ -185,6 +183,7 @@ export default function PlanesSection() {
       <div className="grid gap-6 md:grid-cols-3">
         {PLANES.map(({ key, badge, featured, items }) => {
           const plan = PAYMENTS.izipay.links[key];
+          const pay = izipayPay(key);
           const waLink = `${EMPRESA.whatsappHref}?text=${encodeURIComponent(
             `Hola GoViaje, quiero información sobre el ${plan.label} para visa americana.`
           )}`;
@@ -217,19 +216,19 @@ export default function PlanesSection() {
 
               <div className="mt-8 space-y-3">
                 {/* CTA primario: Izipay (si vigente) o WhatsApp (si vencido) */}
-                {active ? (
+                {pay.available ? (
                   <>
                     <a
-                      href={plan.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      onClick={() => fireCheckout(plan.label, plan.amount, "PEN")}
+                      href={pay.href}
+                      {...(pay.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                      onClick={pay.external ? () => fireCheckout(plan.label, plan.amount, "PEN") : undefined}
                       className="inline-flex w-full justify-center rounded-full bg-[#0B1F3A] px-5 py-4 font-bold text-white transition hover:bg-[#162d52]"
                     >
                       Pagar S/ {plan.amount} con Izipay
                     </a>
                     <IzipayMicrocopy />
                     {/* Nota post-pago */}
+                    {pay.external && (
                     <p className="text-center text-xs text-slate-500">
                       Después de pagar,{" "}
                       <WALink
@@ -243,6 +242,7 @@ export default function PlanesSection() {
                       </WALink>{" "}
                       para iniciar tu trámite.
                     </p>
+                    )}
                   </>
                 ) : (
                   <WALink
@@ -256,7 +256,7 @@ export default function PlanesSection() {
                 )}
 
                 {/* CTA secundario: WhatsApp si aún tiene dudas */}
-                {active && (
+                {pay.available && (
                   <WALink
                     href={waLink}
                     cta_position="middle"
@@ -273,7 +273,8 @@ export default function PlanesSection() {
 
               {/* Nota precio por persona */}
               <p className="mt-4 text-center text-[11px] leading-4 text-slate-400">
-                Precio por persona. ¿Viajan varios? Paga un link por cada solicitante o{" "}
+                Precio por persona. ¿Viajan varios?{" "}
+                {pay.external ? "Paga un link por cada solicitante o" : "Al pagar eliges cuántos solicitantes, o"}{" "}
                 <WALink
                   href={waLink}
                   cta_position="middle"
