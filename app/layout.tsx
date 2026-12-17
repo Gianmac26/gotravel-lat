@@ -63,7 +63,7 @@ const organizationJsonLd = {
   taxID: EMPRESA.ruc,
   url: SITE_URL,
   email: EMPRESA.emailAtencion,
-  telephone: "+51928672932",
+  telephone: EMPRESA.telefonoE164,
   address: {
     "@type": "PostalAddress",
     streetAddress: "Av. Benavides 1944",
@@ -87,7 +87,7 @@ const organizationJsonLd = {
   contactPoint: {
     "@type": "ContactPoint",
     contactType: "customer service",
-    telephone: "+51928672932",
+    telephone: EMPRESA.telefonoE164,
     email: EMPRESA.emailAtencion,
     areaServed: ["PE", "CO", "MX", "EC"],
     availableLanguage: "Spanish",

@@ -11,8 +11,8 @@ import { ADELANTO, EMPRESA, TASA_USA } from "../lib/empresa";
 
 const WA_TEXT =
   "Hola GoViaje, quiero que busquen cupos para adelantar mi cita de visa americana. Ya tengo cita.";
-const WA_URL = `https://wa.me/51928672932?text=${encodeURIComponent(WA_TEXT)}`;
-const WA_DESDE_CERO = `https://wa.me/51928672932?text=${encodeURIComponent(
+const WA_URL = `${EMPRESA.whatsappHref}?text=${encodeURIComponent(WA_TEXT)}`;
+const WA_DESDE_CERO = `${EMPRESA.whatsappHref}?text=${encodeURIComponent(
   "Hola GoViaje, aún no inicié mi trámite de visa americana y quiero ayuda desde cero."
 )}`;
 

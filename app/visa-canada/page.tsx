@@ -11,7 +11,7 @@ import GuideCards from "../components/GuideCards";
 import { WA_MENSAJES } from "../lib/wa-mensajes";
 
 function wa(text: string) {
-  return `https://wa.me/51928672932?text=${encodeURIComponent(text)}`;
+  return `${EMPRESA.whatsappHref}?text=${encodeURIComponent(text)}`;
 }
 
 const WA_GENERAL = wa(WA_MENSAJES.canada);

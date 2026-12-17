@@ -4,9 +4,10 @@ import SiteHeader from "./SiteHeader";
 import SiteFooter from "./SiteFooter";
 import WALink, { type WAService } from "./WALink";
 import { BLOG_POSTS, ARTICLE_TAG_MAP } from "../lib/blog-posts";
+import { EMPRESA } from "../lib/empresa";
 
 const WHATSAPP_URL =
-  "https://wa.me/51928672932?text=Hola%20GoViaje,%20quiero%20asesor%C3%ADa%20para%20mi%20visa";
+  `${EMPRESA.whatsappHref}?text=Hola%20GoViaje,%20quiero%20asesor%C3%ADa%20para%20mi%20visa`;
 
 export type ArticleBlock =
   | { type: "p"; text: string }
@@ -109,7 +110,7 @@ export default function ArticleLayout({
     : [];
 
   const midCtaService: WAService = service === "auto" ? (TAG_SERVICE[tag] ?? "general") : service;
-  const midCtaWhatsapp = `https://wa.me/51928672932?text=${encodeURIComponent(
+  const midCtaWhatsapp = `${EMPRESA.whatsappHref}?text=${encodeURIComponent(
     `Hola GoViaje, quisiera que revisen mi caso ${MID_CTA_WHATSAPP_MOMENT[midCtaService]}.`,
   )}`;
 

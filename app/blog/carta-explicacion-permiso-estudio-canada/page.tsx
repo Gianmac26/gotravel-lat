@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleLayout from "../../components/ArticleLayout";
 import WALink from "../../components/WALink";
+import { EMPRESA } from "../../lib/empresa";
 export const metadata: Metadata = {
   title: "Carta de explicación para el permiso de estudio de Canadá (2026)",
   description:
@@ -17,7 +18,7 @@ export const metadata: Metadata = {
 };
 
 const WA_URL =
-  "https://wa.me/51928672932?text=Hola%20GoViaje%2C%20voy%20a%20pedir%20permiso%20de%20estudio%20en%20Canad%C3%A1%20y%20necesito%20ayuda%20con%20mi%20carta%20de%20explicaci%C3%B3n.";
+  `${EMPRESA.whatsappHref}?text=Hola%20GoViaje%2C%20voy%20a%20pedir%20permiso%20de%20estudio%20en%20Canad%C3%A1%20y%20necesito%20ayuda%20con%20mi%20carta%20de%20explicaci%C3%B3n.`;
 
 const SECTIONS = [
   {

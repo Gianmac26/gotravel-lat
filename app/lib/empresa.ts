@@ -3,8 +3,17 @@ export const EMPRESA = {
   nombreComercial: "GoViaje",
   ruc: "20606668733",
   domicilio: "Av. Benavides 1944, Miraflores, Lima",
-  whatsapp: "+51 928 672 932",
-  whatsappHref: "https://wa.me/51928672932",
+  /** WhatsApp (todos los botones, CTAs y mensajes prellenados). */
+  whatsapp: "+1 208 439 8419",
+  whatsappHref: "https://wa.me/12084398419",
+  /**
+   * Teléfono solo para llamadas. Es el número histórico del negocio: se mantiene en el
+   * schema (Organization.telephone), footer y NAP para no romper la coherencia con
+   * Google Business Profile y citaciones externas.
+   */
+  telefono: "+51 928 672 932",
+  telefonoE164: "+51928672932",
+  telefonoHref: "tel:+51928672932",
   descriptorCobro: "IZI*MARCALCORP",
 
   emailAtencion: "hola@goviaje.uk",

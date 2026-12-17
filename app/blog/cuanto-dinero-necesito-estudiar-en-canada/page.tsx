@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleLayout from "../../components/ArticleLayout";
 import WALink from "../../components/WALink";
+import { EMPRESA } from "../../lib/empresa";
 export const metadata: Metadata = {
   title: "¿Cuánto dinero necesito para estudiar en Canadá? (2026)",
   description:
@@ -17,7 +18,7 @@ export const metadata: Metadata = {
 };
 
 const WA_URL =
-  "https://wa.me/51928672932?text=Hola%20GoViaje%2C%20quiero%20estudiar%20en%20Canad%C3%A1%20y%20necesito%20orientaci%C3%B3n%20sobre%20la%20prueba%20de%20fondos.";
+  `${EMPRESA.whatsappHref}?text=Hola%20GoViaje%2C%20quiero%20estudiar%20en%20Canad%C3%A1%20y%20necesito%20orientaci%C3%B3n%20sobre%20la%20prueba%20de%20fondos.`;
 
 const SECTIONS = [
   {

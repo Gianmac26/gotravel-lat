@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleLayout from "../../components/ArticleLayout";
 import WALink from "../../components/WALink";
+import { EMPRESA } from "../../lib/empresa";
 
 export const metadata: Metadata = {
   title: "Tramitar la visa americana solo o con asesoría (2026)",
@@ -18,7 +19,7 @@ export const metadata: Metadata = {
 };
 
 const WA_URL =
-  "https://wa.me/51928672932?text=Hola%20GoViaje%2C%20quiero%20evaluar%20si%20necesito%20asesor%C3%ADa%20para%20mi%20visa%20americana.";
+  `${EMPRESA.whatsappHref}?text=Hola%20GoViaje%2C%20quiero%20evaluar%20si%20necesito%20asesor%C3%ADa%20para%20mi%20visa%20americana.`;
 
 const SECTIONS = [
   {

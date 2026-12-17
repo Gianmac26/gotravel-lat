@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleLayout from "../../components/ArticleLayout";
 import WALink from "../../components/WALink";
+import { EMPRESA } from "../../lib/empresa";
 export const metadata: Metadata = {
   title: "Cómo estudiar en Estados Unidos desde Perú: guía 2026",
   description:
@@ -17,7 +18,7 @@ export const metadata: Metadata = {
 };
 
 const WA_URL =
-  "https://wa.me/51928672932?text=Hola%20GoViaje%2C%20quiero%20estudiar%20en%20Estados%20Unidos%20y%20necesito%20orientaci%C3%B3n%20para%20la%20visa%20F-1.";
+  `${EMPRESA.whatsappHref}?text=Hola%20GoViaje%2C%20quiero%20estudiar%20en%20Estados%20Unidos%20y%20necesito%20orientaci%C3%B3n%20para%20la%20visa%20F-1.`;
 
 const SECTIONS = [
   {

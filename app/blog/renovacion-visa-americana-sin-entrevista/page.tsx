@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleLayout from "../../components/ArticleLayout";
 import WALink from "../../components/WALink";
+import { EMPRESA } from "../../lib/empresa";
 
 export const metadata: Metadata = {
   title: "Renovación visa americana sin entrevista en Perú",
@@ -18,7 +19,7 @@ export const metadata: Metadata = {
 };
 
 const WA_URL =
-  "https://wa.me/51928672932?text=Hola%20GoViaje%2C%20quiero%20renovar%20mi%20visa%20americana%20y%20saber%20si%20califico%20para%20la%20exenci%C3%B3n%20de%20entrevista.";
+  `${EMPRESA.whatsappHref}?text=Hola%20GoViaje%2C%20quiero%20renovar%20mi%20visa%20americana%20y%20saber%20si%20califico%20para%20la%20exenci%C3%B3n%20de%20entrevista.`;
 
 const SECTIONS = [
   {
