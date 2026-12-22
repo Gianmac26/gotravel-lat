@@ -11,7 +11,14 @@ function IconLibro({ className = "h-4 w-4" }: { className?: string }) {
   );
 }
 
-export default function SiteFooter({ waEvent = "whatsapp_click" }: { waEvent?: string }) {
+export default function SiteFooter({
+  waEvent = "whatsapp_click",
+  notaMarca,
+}: {
+  waEvent?: string;
+  /** Línea legal adicional bajo el copyright (solo la usa el home). */
+  notaMarca?: string;
+}) {
   return (
     <footer className="border-t border-[#E2E8F0] bg-[#F1F5F9] px-4 py-12 sm:px-6 lg:px-8">
       <div className="mx-auto max-w-6xl">
@@ -144,6 +151,7 @@ export default function SiteFooter({ waEvent = "whatsapp_click" }: { waEvent?: s
         <div className="mt-8 flex flex-col gap-3 border-t border-[#E2E8F0] pt-6 text-center text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between sm:text-left">
           <span>
             © {new Date().getFullYear()} {EMPRESA.razonSocial} · RUC {EMPRESA.ruc} · No somos agencia de viajes.
+            {notaMarca && <span className="mt-1 block">{notaMarca}</span>}
           </span>
           <span className="flex flex-wrap justify-center gap-4 sm:justify-start">
             <Link href="/terminos-y-condiciones" className="transition hover:text-[#0B1F3A]">Términos y condiciones</Link>

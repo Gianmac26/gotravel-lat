@@ -983,7 +983,7 @@ export default function Home() {
         </section>
       </main>
 
-      <SiteFooter />
+      <SiteFooter notaMarca="GoViaje es una marca de AMG Comunica SAC – RUC 20606668733" />
 
       {/* ═══════════ STICKY WHATSAPP — MOBILE ═══════════ */}
       <div className="fixed bottom-0 left-0 right-0 z-50 border-t border-[#E2E8F0] bg-white/95 p-3 backdrop-blur-lg sm:hidden">
